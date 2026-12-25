@@ -12,5 +12,10 @@ SUMMARY:울산울주세계산악영화제
 DESCRIPTION:https://www.umff.kr/kor/default.asp\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:울산울주세계산악영화제
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

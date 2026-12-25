@@ -12,5 +12,10 @@ SUMMARY:부산국제어린이청소년영화제
 DESCRIPTION:https://www.biky.or.kr/kor/default.asp\n날짜는 바뀔 수 
  있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:부산국제어린이청소년영화제
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
