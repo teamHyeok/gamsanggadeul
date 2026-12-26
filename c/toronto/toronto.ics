@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270920
 SUMMARY:토론토국제영화제
 DESCRIPTION:https://tiff.net/\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.
+ 내를 확인하세요.\n정리한 쪽: https://gamsanggadeul.com/c/toro
+ nto/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:토론토국제영화제
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:토론토국제영화제

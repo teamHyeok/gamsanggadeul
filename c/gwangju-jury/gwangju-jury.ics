@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:광주여성영화제 귄 관객심사단
+BEGIN:VEVENT
+UID:gwangju-jury-look-2027@movie.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:귄 관객심사단 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.30에 접수를 시작했어요.\nhttp
+ ://www.wffig.com/bbs/board.php?bo_table=b01&wr_id=183\n정리한 쪽: ht
+ tps://gamsanggadeul.com/c/gwangju-jury/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:귄 관객심사단 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

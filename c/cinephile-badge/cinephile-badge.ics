@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:부산단편영화제 시네필 배지
+BEGIN:VEVENT
+UID:cinephile-badge-look-2027@movie.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:시네필 배지 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.3.16에 접수를 시작했어요.\nhttp
+ s://www.bisff.org/bbs/board.php?bo_table=notice&wr_id=525\n정리한 쪽
+ : https://gamsanggadeul.com/c/cinephile-badge/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:시네필 배지 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

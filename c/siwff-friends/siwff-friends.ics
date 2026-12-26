@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서울국제여성영화제 시우프렌즈
+BEGIN:VEVENT
+UID:siwff-friends-look-2027@movie.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:시우프렌즈 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.15에 접수를 시작했어요.\nhttp
+ s://volunteer.siwff.or.kr/\n정리한 쪽: https://gamsanggadeul.com/c/s
+ iwff-friends/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:시우프렌즈 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

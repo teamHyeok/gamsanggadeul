@@ -4,14 +4,36 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:부산국제어린이청소년영화제
 BEGIN:VEVENT
+UID:biky-look-2027@movie.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:비키(BIKY) 예매 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.18에 예매를 시작했어요.\nhttp
+ s://www.biky.or.kr/kor/default.asp\n정리한 쪽: https://gamsanggadeul
+ .com/c/biky/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:비키(BIKY) 예매 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:biky-day-20270707@movie.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270714
 SUMMARY:부산국제어린이청소년영화제
 DESCRIPTION:https://www.biky.or.kr/kor/default.asp\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://gam
+ sanggadeul.com/c/biky/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:부산국제어린이청소년영화제
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:부산국제어린이청소년영화제

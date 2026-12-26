@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:무주산골영화제 산골친구
+BEGIN:VEVENT
+UID:muju-friends-look-2027@movie.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:산골친구 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.3.19에 접수를 시작했어요.\nhttp
+ s://volunteer.mjff.or.kr/\n정리한 쪽: https://gamsanggadeul.com/c/mu
+ ju-friends/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:산골친구 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

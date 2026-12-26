@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:부천 비판히어로즈
+BEGIN:VEVENT
+UID:bifan-heroes-look-2027@movie.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:부천 비판히어로즈 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.4.13에 접수를 시작했어요.\nhttp
+ s://volunteer.bifan.kr/recruitment_guide/guide01.asp\n정리한 쪽: htt
+ ps://gamsanggadeul.com/c/bifan-heroes/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:부천 비판히어로즈 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

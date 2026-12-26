@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서울동물영화제 관객리뷰단
+BEGIN:VEVENT
+UID:animal-review-look-2027@movie.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:동물영화 리뷰단 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.9.20에 접수를 시작했어요.\nhttp
+ s://saff.kr/notice_cat/%ec%a0%9c8%ed%9a%8c-%ec%84%9c%ec%9a%b8%eb%8f%99%e
+ b%ac%bc%ec%98%81%ed%99%94%ec%a0%9c-%ec%9e%90%ec%9b%90%ed%99%9c%eb%8f%99%
+ ea%b0%80-%eb%aa%a8%ec%a7%91/\n정리한 쪽: https://gamsanggadeul.com/c
+ /animal-review/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:동물영화 리뷰단 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

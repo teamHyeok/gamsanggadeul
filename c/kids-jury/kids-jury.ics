@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서울국제어린이영화제 어린이 심사위원
+BEGIN:VEVENT
+UID:kids-jury-look-2027@movie.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:어린이 심사위원 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.27에 접수를 시작했어요.\nhttp
+ s://sicff.kr/kor/artyboard/mboard.asp?Action=view&strBoardID=C9W6_EMGU&i
+ ntSeq=1051\n정리한 쪽: https://gamsanggadeul.com/c/kids-jury/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:어린이 심사위원 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

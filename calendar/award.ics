@@ -5,32 +5,35 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:감상가들 시상식
 BEGIN:VEVENT
 UID:mbc-drama-day-20261230@movie.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:MBC 연기대상
 DESCRIPTION:https://www.esquirekorea.co.kr/article/1915017\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://gamsanggadeul.com/c/mbc-drama/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kbs-drama-day-20261231@movie.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:KBS 연기대상
 DESCRIPTION:https://www.esquirekorea.co.kr/article/1915017\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://gamsanggadeul.com/c/kbs-drama/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sbs-drama-day-20261231@movie.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:SBS 연기대상
 DESCRIPTION:https://www.esquirekorea.co.kr/article/1915017\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://gamsanggadeul.com/c/sbs-drama/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

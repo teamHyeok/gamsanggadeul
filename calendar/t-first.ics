@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:감상가들 처음 가기 좋은 영화제\, 서울에서 
+ 가까운 곳
+BEGIN:VEVENT
+UID:kofa-day-20261231@movie.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270129
+SUMMARY:한국영상자료원 기획전
+DESCRIPTION:https://www.koreafilm.or.kr/cinematheque/screenings\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://gamsanggadeul.com/c/kofa/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:diaff-day-20270512@movie.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270517
+SUMMARY:디아스포라영화제
+DESCRIPTION:https://www.diaff.org/kor/default.asp\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://gam
+ sanggadeul.com/c/diaff/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sieff-day-20270603@movie.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270701
+SUMMARY:서울국제환경영화제
+DESCRIPTION:https://sieff.kr/sub/aboutSIEFF\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://gamsangga
+ deul.com/c/sieff/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bifan-day-20270701@movie.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270712
+SUMMARY:부천국제판타스틱영화제
+DESCRIPTION:https://www.bifan.kr/\n날짜는 바뀔 수 있어요. 공식
+  안내를 확인하세요.\n정리한 쪽: https://gamsanggadeul.com/c/
+ bifan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:biaf-day-20271022@movie.gadeul
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271027
+SUMMARY:부천국제애니메이션페스티벌
+DESCRIPTION:https://www.biaf.or.kr/kr/\n날짜는 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.\n정리한 쪽: https://gamsanggadeul.
+ com/c/biaf/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

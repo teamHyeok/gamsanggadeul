@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:전주국제영화제 지프지기
+BEGIN:VEVENT
+UID:jiff-jigi-look-2027@movie.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:지프지기 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.2.5에 접수를 시작했어요.\nhttps
+ ://volunteer.jeonjufest.kr/01_01.html\n정리한 쪽: https://gamsanggad
+ eul.com/c/jiff-jigi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:지프지기 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서울드라마어워즈
+BEGIN:VEVENT
+UID:seoul-drama-look-2027@movie.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:서울드라마어워즈 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.10.8에 열렸어요.\nhttps://www.seoul
+ drama.org/bbs/content.php?co_id=overview\n정리한 쪽: https://gamsang
+ gadeul.com/c/seoul-drama/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울드라마어워즈 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

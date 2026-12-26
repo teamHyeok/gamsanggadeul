@@ -4,14 +4,36 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:전주국제영화제
 BEGIN:VEVENT
+UID:jeonju-look-2027@movie.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:전주국제영화제 예매 열렸는지 보기
+DESCRIPTION:지난번에는 2026.4.15에 예매를 시작했어요.\nhttp
+ s://www.jeonjufest.kr/\n정리한 쪽: https://gamsanggadeul.com/c/jeonj
+ u/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전주국제영화제 예매 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:jeonju-day-20270428@movie.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270508
 SUMMARY:전주국제영화제
 DESCRIPTION:https://www.jeonjufest.kr/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://gamsanggadeul.
+ com/c/jeonju/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전주국제영화제
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:전주국제영화제

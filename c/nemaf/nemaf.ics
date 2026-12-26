@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서울국제시네미디어페스티벌
+BEGIN:VEVENT
+UID:nemaf-look-2027@movie.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+SUMMARY:서울국제시네미디어페스티벌 예매 열렸는지 보
+ 기
+DESCRIPTION:지난번에는 2026.8.11에 예매를 시작했어요.\nhttp
+ s://www.nemaf.net/\n정리한 쪽: https://gamsanggadeul.com/c/nemaf/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울국제시네미디어페스티벌 예매 열렸는지 
+ 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:제주여성영화제 요망진 관객심사단
+BEGIN:VEVENT
+UID:jeju-jury-look-2027@movie.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:요망진 관객심사단 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.21에 접수를 시작했어요.\nhttp
+ ://jejuwomen.tistory.com/822\n정리한 쪽: https://gamsanggadeul.com/c
+ /jeju-jury/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:요망진 관객심사단 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:부산단편영화제 숏포터즈
+BEGIN:VEVENT
+UID:short-porters-look-2027@movie.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:숏포터즈 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.3.9에 접수를 시작했어요.\nhttps
+ ://www.bisff.org/bbs/board.php?bo_table=notice&wr_id=522&page=2\n정리
+ 한 쪽: https://gamsanggadeul.com/c/short-porters/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:숏포터즈 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

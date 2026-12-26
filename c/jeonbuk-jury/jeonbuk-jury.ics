@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:전북독립영화제 관객심사단
+BEGIN:VEVENT
+UID:jeonbuk-jury-look-2027@movie.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:전북독립영화제 관객심사단 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.11에 접수를 시작했어요.\nhttp
+ ://www.jifa.or.kr/bbs/board.php?bo_table=cust01&wr_id=3127\n정리한 
+ 쪽: https://gamsanggadeul.com/c/jeonbuk-jury/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전북독립영화제 관객심사단 접수 열렸는지 보
+ 기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

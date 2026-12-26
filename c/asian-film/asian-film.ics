@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:아시안필름어워즈
+BEGIN:VEVENT
+UID:asian-film-look-2027@movie.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:아시안필름어워즈 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.3.15에 열렸어요.\nhttps://www.afa-a
+ cademy.com/ko/awards_kr/\n정리한 쪽: https://gamsanggadeul.com/c/asi
+ an-film/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:아시안필름어워즈 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
