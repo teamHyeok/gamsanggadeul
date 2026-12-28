@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:아카데미 시상식 후보 발표 (미국 날짜)
+BEGIN:VEVENT
+UID:oscars-nominations-day-20270121@movie.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:아카데미 시상식 후보 발표 (미국 날짜)
+DESCRIPTION:미국 현지 날짜예요. 발표 시각은 공식 공지에
+ 서 확인하세요.\nhttps://press.oscars.org/news/99th-oscarsr-shortli
+ sts-12-award-categories-announced\n정리한 쪽: https://gamsanggadeul.
+ com/c/oscars/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:아카데미 시상식 후보 발표 (미국 날짜)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:아카데미 시상식 후보 발표 (미국 날짜)
+TRIGGER:-PT14H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
