@@ -4,102 +4,103 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:감상가들 해외
 BEGIN:VEVENT
-UID:golden-globes-day-20270110@movie.gadeul
-DTSTAMP:20261226T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:골든글로브
-DESCRIPTION:https://goldenglobes.com/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.\n정리한 쪽: https://gamsanggadeul.
- com/c/golden-globes/
+UID:golden-globes-day-20270111@movie.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:골든글로브 시상식
+DESCRIPTION:베벌리힐스\n한국 시각 오전 9시 30분 중계\nhttp
+ s://goldenglobes.com/\n날짜는 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.\n정리한 쪽: https://gamsanggadeul.com/c/golden-glob
+ es/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sundance-day-20270121@movie.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270201
 SUMMARY:선댄스영화제
-DESCRIPTION:https://www.sundance.org/festivals/sundance-film-festival/abo
- ut/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
- 정리한 쪽: https://gamsanggadeul.com/c/sundance/
+DESCRIPTION:미국 볼더\nhttps://www.sundance.org/festivals/sundance-fi
+ lm-festival/about/\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://gamsanggadeul.com/c/sundance/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:berlin-day-20270210@movie.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270222
 SUMMARY:베를린국제영화제
-DESCRIPTION:https://www.berlinale.de/en/dates.html\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://gam
- sanggadeul.com/c/berlin/
+DESCRIPTION:독일 베를린\nhttps://www.berlinale.de/en/dates.html\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://gamsanggadeul.com/c/berlin/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bafta-day-20270221@movie.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:영국 아카데미 영화상
-DESCRIPTION:https://www.bafta.org/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://gamsanggadeul.com
- /c/bafta/
+DESCRIPTION:영국 런던\nhttps://www.bafta.org/\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://gam
+ sanggadeul.com/c/bafta/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:oscars-day-20270314@movie.gadeul
-DTSTAMP:20261226T000000Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
+UID:oscars-day-20270315@movie.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
 SUMMARY:아카데미 시상식
-DESCRIPTION:https://www.oscars.org/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://gamsanggadeul.com
- /c/oscars/
+DESCRIPTION:미국\n한국 시각 오전 8시 중계\nhttps://www.oscars.
+ org/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\
+ n정리한 쪽: https://gamsanggadeul.com/c/oscars/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cannes-day-20270511@movie.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270523
 SUMMARY:칸영화제
-DESCRIPTION:https://www.festival-cannes.com/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://gamsangga
- deul.com/c/cannes/
+DESCRIPTION:프랑스 칸\nhttps://www.festival-cannes.com/\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://gamsanggadeul.com/c/cannes/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:locarno-day-20270804@movie.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270804
 DTEND;VALUE=DATE:20270815
 SUMMARY:로카르노영화제
-DESCRIPTION:https://www.locarnofestival.ch/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://gamsangga
- deul.com/c/locarno/
+DESCRIPTION:로카르노\nhttps://www.locarnofestival.ch/\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://gamsanggadeul.com/c/locarno/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:venice-day-20270901@movie.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270912
-SUMMARY:베네치아국제영화제
-DESCRIPTION:https://www.labiennale.org/en/cinema/2027\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
- /gamsanggadeul.com/c/venice/
+SUMMARY:베니스국제영화제
+DESCRIPTION:베네치아\nhttps://www.labiennale.org/en/cinema/2027\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://gamsanggadeul.com/c/venice/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:toronto-day-20270909@movie.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270920
 SUMMARY:토론토국제영화제
-DESCRIPTION:https://tiff.net/\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.\n정리한 쪽: https://gamsanggadeul.com/c/toro
- nto/
+DESCRIPTION:캐나다 토론토\nhttps://tiff.net/\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://gam
+ sanggadeul.com/c/toronto/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

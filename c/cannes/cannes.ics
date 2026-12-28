@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270523
 SUMMARY:칸영화제
-DESCRIPTION:https://www.festival-cannes.com/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://gamsangga
- deul.com/c/cannes/
+DESCRIPTION:프랑스 칸\nhttps://www.festival-cannes.com/\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://gamsanggadeul.com/c/cannes/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

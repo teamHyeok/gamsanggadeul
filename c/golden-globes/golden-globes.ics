@@ -2,25 +2,26 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
-X-WR-CALNAME:골든글로브
+X-WR-CALNAME:골든글로브 시상식
 BEGIN:VEVENT
-UID:golden-globes-day-20270110@movie.gadeul
+UID:golden-globes-day-20270111@movie.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-SUMMARY:골든글로브
-DESCRIPTION:https://goldenglobes.com/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.\n정리한 쪽: https://gamsanggadeul.
- com/c/golden-globes/
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:골든글로브 시상식
+DESCRIPTION:베벌리힐스\n한국 시각 오전 9시 30분 중계\nhttp
+ s://goldenglobes.com/\n날짜는 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.\n정리한 쪽: https://gamsanggadeul.com/c/golden-glob
+ es/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:골든글로브
+DESCRIPTION:골든글로브 시상식
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:골든글로브
+DESCRIPTION:골든글로브 시상식
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT

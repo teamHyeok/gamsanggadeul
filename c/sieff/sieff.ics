@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270701
 SUMMARY:서울국제환경영화제
-DESCRIPTION:https://sieff.kr/sub/aboutSIEFF\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://gamsangga
- deul.com/c/sieff/
+DESCRIPTION:서울·온라인\nhttps://sieff.kr/sub/aboutSIEFF\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://gamsanggadeul.com/c/sieff/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270222
 SUMMARY:베를린국제영화제
-DESCRIPTION:https://www.berlinale.de/en/dates.html\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://gam
- sanggadeul.com/c/berlin/
+DESCRIPTION:독일 베를린\nhttps://www.berlinale.de/en/dates.html\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://gamsanggadeul.com/c/berlin/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

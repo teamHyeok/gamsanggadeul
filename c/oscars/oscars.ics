@@ -4,14 +4,14 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:아카데미 시상식
 BEGIN:VEVENT
-UID:oscars-day-20270314@movie.gadeul
+UID:oscars-day-20270315@movie.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
 SUMMARY:아카데미 시상식
-DESCRIPTION:https://www.oscars.org/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://gamsanggadeul.com
- /c/oscars/
+DESCRIPTION:미국\n한국 시각 오전 8시 중계\nhttps://www.oscars.
+ org/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\
+ n정리한 쪽: https://gamsanggadeul.com/c/oscars/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -25,9 +25,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270929
 SUMMARY:울산울주세계산악영화제
-DESCRIPTION:https://www.umff.kr/kor/default.asp\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://gamsan
- ggadeul.com/c/umff/
+DESCRIPTION:울산 울주\nhttps://www.umff.kr/kor/default.asp\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://gamsanggadeul.com/c/umff/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

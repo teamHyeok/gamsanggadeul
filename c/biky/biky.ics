@@ -25,9 +25,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270714
 SUMMARY:부산국제어린이청소년영화제
-DESCRIPTION:https://www.biky.or.kr/kor/default.asp\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://gam
- sanggadeul.com/c/biky/
+DESCRIPTION:부산\nhttps://www.biky.or.kr/kor/default.asp\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://gamsanggadeul.com/c/biky/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

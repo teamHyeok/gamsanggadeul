@@ -25,9 +25,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271022
 DTEND;VALUE=DATE:20271027
 SUMMARY:부천국제애니메이션페스티벌
-DESCRIPTION:https://www.biaf.or.kr/kr/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.\n정리한 쪽: https://gamsanggadeul.
- com/c/biaf/
+DESCRIPTION:부천\nhttps://www.biaf.or.kr/kr/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://gamsan
+ ggadeul.com/c/biaf/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

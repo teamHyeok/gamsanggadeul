@@ -2,25 +2,25 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
-X-WR-CALNAME:베네치아국제영화제
+X-WR-CALNAME:베니스국제영화제
 BEGIN:VEVENT
 UID:venice-day-20270901@movie.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270912
-SUMMARY:베네치아국제영화제
-DESCRIPTION:https://www.labiennale.org/en/cinema/2027\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
- /gamsanggadeul.com/c/venice/
+SUMMARY:베니스국제영화제
+DESCRIPTION:베네치아\nhttps://www.labiennale.org/en/cinema/2027\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://gamsanggadeul.com/c/venice/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:베네치아국제영화제
+DESCRIPTION:베니스국제영화제
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:베네치아국제영화제
+DESCRIPTION:베니스국제영화제
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT

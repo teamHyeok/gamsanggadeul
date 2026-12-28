@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270201
 SUMMARY:선댄스영화제
-DESCRIPTION:https://www.sundance.org/festivals/sundance-film-festival/abo
- ut/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
- 정리한 쪽: https://gamsanggadeul.com/c/sundance/
+DESCRIPTION:미국 볼더\nhttps://www.sundance.org/festivals/sundance-fi
+ lm-festival/about/\n날짜는 바뀔 수 있어요. 공식 안내를 확
+ 인하세요.\n정리한 쪽: https://gamsanggadeul.com/c/sundance/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
