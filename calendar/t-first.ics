@@ -5,17 +5,6 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:감상가들 처음 가기 좋은 영화제\, 서울에서 
  가까운 곳
 BEGIN:VEVENT
-UID:kofa-day-20261231@movie.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270129
-SUMMARY:한국영상자료원 기획전
-DESCRIPTION:서울 상암\nhttps://www.koreafilm.or.kr/cinematheque/scree
- nings\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
- \n정리한 쪽: https://gamsanggadeul.com/c/kofa/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:diaff-day-20270512@movie.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270512

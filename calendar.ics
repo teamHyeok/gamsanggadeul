@@ -4,39 +4,6 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:감상가들
 BEGIN:VEVENT
-UID:kofa-day-20261231@movie.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270129
-SUMMARY:한국영상자료원 기획전
-DESCRIPTION:서울 상암\nhttps://www.koreafilm.or.kr/cinematheque/scree
- nings\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
- \n정리한 쪽: https://gamsanggadeul.com/c/kofa/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:kbs-drama-day-20261231@movie.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:KBS 연기대상
-DESCRIPTION:https://www.esquirekorea.co.kr/article/1915017\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
- ps://gamsanggadeul.com/c/kbs-drama/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:sbs-drama-day-20261231@movie.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:SBS 연기대상
-DESCRIPTION:https://www.esquirekorea.co.kr/article/1915017\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
- ps://gamsanggadeul.com/c/sbs-drama/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:golden-globes-day-20270111@movie.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270111
